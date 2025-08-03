@@ -1,0 +1,17 @@
+body {
+  text-align: center;
+  font-family: sans-serif;
+  background: #f9f9f9;
+}
+
+canvas {
+  border: 2px solid #333;
+  background-color: #eee;
+  display: block;
+  margin: 20px auto;
+}
+
+#score {
+  font-size: 20px;
+  margin-top: -10px;
+}
